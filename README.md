@@ -44,3 +44,7 @@ Run the following with Python 3 (standard library only), without optimisation:
     python verify.py
 
 This checks progression-freeness and both recorded endpoints for all three constructions. It does not rerun a search for better alphabets.
+
+## Four-term progressions (additional candidate)
+
+The [base-55 checkpoint](k4/README.md) gives a proposed bound above 4.44174303021853597302504. Its arithmetic was checked on the supplied data; a past independent progression check used the same named checkpoint, but a full replay on the exact supplied bytes is pending. This is separate from the verified k=8, 9 and 10 constructions.
